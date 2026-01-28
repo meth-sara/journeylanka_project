@@ -1,0 +1,6 @@
+
+{
+  "name": "JourneyLanka - Smart Sri Lanka Travel Planner",
+  "description": "An AI-powered tropical travel planner for Sri Lanka with itinerary optimization, budget analysis, and hidden gem discovery.",
+  "requestFramePermissions": ["geolocation"]
+}
